@@ -8,6 +8,13 @@ Wspinaj się wokół kasztanowca, unikaj orzechów i strąć 47 kasztanów na pi
 
 Na start przytrzymaj **→** i naciśnij **Spację**. Puść strzałkę nad gałęzią. Gdy podejdziesz do kasztana, naciśnij **E**. W ten sposób rozbroisz też pilnującą go wiewiórkę. Wykrzyknik nad jej głową zapowiada rzut.
 
+Każde drzewo ma inny kształt i kolor liści. Wyżej położone gałęzie dzielą różne odległości. Na kolejnych poziomach lądowania wymagają większej precyzji, a wiewiórki rzucają częściej i szybciej.
+
+- Każdy poziom zaczynasz z **5 punktami życia**. Wiewiórki czekają na twój pierwszy ruch.
+- Upadek na niższą gałąź lub poza trasę, trafienie orzechem i zderzenie z uzbrojoną wiewiórką zabierają po jednym punkcie. Gdy chłopiec miga, jest chwilowo odporny. Celowe zejście w dół jest bezpieczne.
+- **Wyląduj na wiewiórce**, żeby zrzucić ją z gałęzi i odbić się w górę. Jej orzech znika. Kasztan nadal trzeba strącić.
+- Po utracie ostatniego punktu możesz powtórzyć bieżący poziom z pełnym paskiem życia.
+
 | Akcja | Klawiatura | Telefon |
 | --- | --- | --- |
 | Ruch | ← → lub A D | Strzałki |
