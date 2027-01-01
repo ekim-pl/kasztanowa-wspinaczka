@@ -4,17 +4,24 @@
 
 Chłopiec wspina się po gałęziach kasztanowca. Kamera obraca się wokół pnia, a strzałka podpowiada kierunek następnego skoku. Przy pierwszym lądowaniu na gałęzi chłopiec automatycznie chowa kasztan do kieszeni. Licznik po lewej pokazuje zebrane kasztany, a po prawej widać zawartość kieszeni i wynik.
 
-## Trasy
+## Pięć światów i bonus
 
-Każdy z pięciu poziomów jest dostępny z menu pauzy lub przycisku z numerem poziomu. Po ukończeniu trasy można przejść do następnej lub powtórzyć bieżącą. Łącznie do zebrania jest 47 kasztanów.
+Ukończ trasę, aby odblokować następną. W menu pauzy możesz powtarzać wcześniejsze poziomy. Gra zapamiętuje najwyższy odblokowany poziom i najlepszy wynik w gwiazdkach dla każdej trasy. Zapis jest lokalny, osobny w aplikacji i w przeglądarce. Po wyczyszczeniu danych gry zaczynasz od pierwszego drzewa.
 
-| Poziom | Kasztany | Przeciwnicy | Szerokość gałęzi | Wyzwanie |
-| --- | ---: | ---: | ---: | --- |
-| 1. Pierwszy obrót | 6 | 2 | 3,54 m | Wykonaj pełny obrót wokół pnia w prawo. |
-| 2. Zawrót głowy | 8 | 3 | 3,28 m | Zmieniaj kierunek po lądowaniu. |
-| 3. Ruda zasadzka | 10 | 5 | 3,12 m | Wyczuj rytm kolejnych rzutów. |
-| 4. Orzechowa burza | 11 | 7 | 2,96 m | Trafiaj na węższe gałęzie i unikaj kolejnych strażników. |
-| 5. Król korony | 12 | 10 | 2,82 m | Pokonaj dwa długie odcinki spirali w przeciwnych kierunkach. |
+| Trasa | Kasztany | Co cię czeka |
+| --- | ---: | --- |
+| 1. Jesienny park | 6 | Unikaj orzechów rzucanych przez wiewiórki. |
+| 2. Nad jeziorem | 8 | Trafiaj na kołyszące się gałęzie i przeskakuj nad żołędziami gawronów. |
+| 3. Zaczarowany las | 10 | W świetle księżyca wypatruj sów i przelatujących nietoperzy. |
+| 4. Burzowe wzgórze | 11 | Uważaj na wiatr, skoki kun i serie rzutów kruków. Pękające gałęzie załamią się pod twoim ciężarem. |
+| 5. Król kasztanowców | 12 | Pokonaj drogę nad chmurami i zmierz się z Kunolisem w koronie. |
+| B. Tęczowa polana | 7 | Jednym skokiem złap lianę i przeskocz na kolejną gałąź. Jednorożec przywraca jeden punkt życia i wzmacnia następny skok. |
+
+**Walka z Kunolisem** zaczyna się na ostatniej gałęzi piątego drzewa. Dostajesz pięć dodatkowych kasztanów na pięć trafień. Naciskaj **Rzuć** lub **F** i unikaj pocisków. Skok na głowę nie działa na Kunolisa. Wykorzystaj też wszystkie zwykłe kasztany z kieszeni, żeby odblokować bonus.
+
+## Jak zdobyć 18 gwiazdek
+
+Na każdej trasie dostajesz jedną gwiazdkę za ukończenie. Dwie kolejne możesz zdobyć niezależnie od siebie. Pierwszą dostajesz za co najmniej 75% możliwych punktów z WC, drugą za przejście bez obrażeń. Leczenie nie cofa obrażeń na potrzeby tej nagrody. Do odblokowania kolejnej trasy wystarczy jedna gwiazdka.
 
 ## Jak grać
 
@@ -24,7 +31,7 @@ Zbierz i wykorzystaj wszystkie kasztany, aby ukończyć poziom. Każdy kasztan m
 
 - **WC +1** zrzuca kasztan, który w locie zmienia się w kupkę. Dostajesz punkt, gdy trafi do muszli. Przytrzymaj przycisk, aby opróżnić kieszeń.
 - **Rzuć** automatycznie celuje w najbliższego przeciwnika w zasięgu. Trafiony spada z gałęzi. Za taki rzut nie dostajesz punktu. Gdy nie ma celu, kasztan pozostaje w kieszeni.
-- Wiewiórki rzucają orzechami, a gawrony żołędziami. Wykrzyknik zapowiada rzut. Wskocz na głowę przeciwnika, aby strącić go bez zużywania kasztana.
+- Wykrzyknik nad przeciwnikiem zapowiada atak. Możesz go strącić skokiem i zachować kasztan na później.
 - Masz pięć punktów życia. Upadek, trafienie pociskiem lub zderzenie z przeciwnikiem zabiera jeden punkt. Gdy chłopiec miga, jest chwilowo odporny.
 
 | Akcja | Klawiatura | Telefon |
